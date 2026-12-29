@@ -1,0 +1,13 @@
+.venv/
+.assets/
+.env
+.env.local
+*.local.toml
+artifacts/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+*.local.json

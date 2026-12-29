@@ -1,0 +1,21 @@
+[station]
+block_size = [0.024, 0.024, 0.026]
+pickup_x = [0.232, 0.280]
+pickup_y = [-0.105, -0.041]
+tray_xy = [0.240, 0.112]
+tray_half_inside = [0.046, 0.046]
+tray_floor = 0.003
+tray_rim = 0.013
+park = [1.32, -0.5, 0.9, 0.0, 0.0]
+inspection = [[0.263, -0.028, 0.120], [0.247, 0.035, 0.130]]
+grasp_height = 0.017
+hover_height = 0.094
+jaw_open = 0.55
+jaw_closed = -0.14
+
+[camera]
+width = 640
+height = 480
+eye = [0.635, -0.070, 0.535]
+look_at = [0.175, 0.0, 0.065]
+fovy = 47.0

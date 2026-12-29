@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -e
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+tabletop_cli="${VIRTUAL_ENV:-.venv}/bin/tabletop"
+if [[ ! -x "$tabletop_cli" ]]; then
+    printf '%s\n' 'Install the project in your virtual environment first. See README.md.' >&2
+    exit 1
+fi
+
+if [[ -f .env ]]; then
+    set -a
+    source ./.env
+    set +a
+fi
+
+exec "$tabletop_cli" "$@"
