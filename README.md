@@ -258,6 +258,8 @@ The tests cover all six benchmark pairs and reproduce the broker's waypoint timi
 
 The [submission video](docs/demo.mp4) shows two matched trials, the recovery steps, a measured control trace and additional tasks. The title cards identify the planner and speed changes. Use `--record dialogue` to capture a new annotated replay, or `--record camera` for RGB alone. Record each run into a new directory. A dialogue run includes prompts, model output and tool data. Review footage and logs before sharing. Private configuration, calibration files named `*.local.json` or `*.local.toml`, upstream assets and raw artifacts are ignored by Git.
 
-## Attribution
+## License and attribution
+
+The original project code is available under the [MIT License](LICENSE).
 
 The retrieval script downloads the upstream [TheRobotStudio SO-ARM100 model and license](https://github.com/TheRobotStudio/SO-ARM100/tree/141aea7bcac2744d92998e30268c413202a56f96) separately. Model weights, the Cyberwave SDK and other dependencies remain subject to their own terms.
